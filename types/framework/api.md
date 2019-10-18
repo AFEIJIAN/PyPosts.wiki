@@ -1,13 +1,15 @@
 # API Reference
 
 ## Navigation
-- [Class: `PostManager`](#class:_postmanager)
-    - [Initialization](#initialization)
-    - Post Management
+- [Class: `PostManager`](#class:-postmanager)
+    - [Initialization](#initialization-constructor)
+    - Post Reading
         - [`GetPostById`](#getpostbyid)
         - [`GetPostInfoById`](#getpostinfobyid)
-    - Author Management
+    - Post Writing
+    - Author Reading
         - [`GetAuthorNameById`](#getauthornamebyid)
+    - Author Writing
     - Other
         - [`close`](#close)
 
