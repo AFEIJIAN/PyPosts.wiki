@@ -15,7 +15,7 @@
 - Server
     - **Localhosted** MySQL Server (Remote server **does not support** currently)
 - Python
-    - Python Modules
+    - Python Modules (can be installed via `pip`)
         - `mysql-connector`
     - Python Modules (Built-in)
         - `json`
