@@ -13,7 +13,7 @@
 
 ## Requirements
 - Server
-    - **Localhosted** MySQL Server
+    - **Localhosted** MySQL Server (Remote server **does not support** currently)
 - Python
     - Python Modules
         - `mysql-connector`
