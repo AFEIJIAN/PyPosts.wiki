@@ -3,7 +3,7 @@
 ## Navigation
 - [About Framework](#about_framework)
 - [Requirements](#requirements)
-- [API Reference](types/framework/api)
+- [API Reference](/types/framework/api)
 
 ## About Framework
 - Framework help you manage posts offline, it is a better alternative to [server](/types/server)
