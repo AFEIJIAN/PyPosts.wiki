@@ -74,4 +74,6 @@ author TEXT \
 4. If provided values are valid, the script will try establish a connection to the MySQL Server
 5. If connection establishment is success, the script will try to create tables within the provided database.
     - If error occurs, the script will terminate and either raise exceptions or errors
+    - If error is raised after this output: `Tables created, proceeding to closing connection.`, don't worry **because your database setup (tables creation) has been completed so you don't need to delete the database and re-setup.**
+    - But if error is raised before the output specified above, **which means your tables creation process might be incomplete, and you should delete the database and re-setup.**
 6. If everything runs fine, it will output `Your MySQL DB is ready!`, which means tables creation is success and database is ready for production/use, after this you may [test](/types/framework/Testing-MySQL-Database) it
