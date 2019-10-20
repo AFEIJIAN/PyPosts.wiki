@@ -3,6 +3,7 @@
 ## Navigation
 - [About Framework](#about_framework)
 - [Requirements](#requirements)
+- [Setup](#setup)
 - [API Reference](/types/framework/api)
 
 ## About Framework
@@ -21,3 +22,8 @@
         - `json`
         - `os`/`os.path`
         - `sys`
+
+## Setup
+### MySQL Database Setup
+- Framework setup is simple, just setup an accessible MySQL Database and user and everything will be okay.
+- See here for detailed [guide](/types/framework/Database-Setup-For-MySQL)
