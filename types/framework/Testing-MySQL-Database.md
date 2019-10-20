@@ -22,10 +22,10 @@ This page shows how you can test your newly created MySQL Database before using 
 ### Automated
 - Automated testing can performed by running a `Python` script
     - This script originally was designed to be used during development
-- It is located under directory `test`
-    - For post reading test, it is called `read_post.py`
-    - For post writing test, it is called `write_post.py`
-    - For post update test, it is called `update_post.py`
-    - For post removal test, it is called `remove_post.py`
+    - It is located under directory `test`
+        - For post reading test, it is called `read_post.py`
+        - For post writing test, it is called `write_post.py`
+        - For post update test, it is called `update_post.py`
+        - For post removal test, it is called `remove_post.py`
 
 **Warning: Do not try to `import` the script, they are not designed to be imported**
