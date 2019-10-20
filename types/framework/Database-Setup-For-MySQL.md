@@ -65,6 +65,6 @@ author TEXT \
         - `{server_hostname}` is the MySQL Server hostname where the newly user stored, it is same as `{server_hostname}` during database user creation
     - You may replace `ALL PRIVILEGES` with other privileges, but make sure it still can write, remove, update, create table's data, see [here](https://kyup.com/tutorials/create-new-user-grant-permissions-mysql/)
 
-7. Now your MySQL Database is ready, go ahead and [test](/types/framework/testing_mysql_database) it.
+7. Now your MySQL Database is ready, go ahead and [test](/types/framework/Testing-MySQL-Database) it.
 
 ### Automated
