@@ -13,6 +13,7 @@
 ### Manual
 - An accessible `MySQL` Server
     - With root access, or capabilities to create users and databases, give privileges
+    - Alternatively, you may use MySQL Server control panel such as `phpmyadmin` to create database
 - Dependencies of `PyPosts`, see [requirements](/types/framework#framework-section-page_requirements)
 
 ### Automated
@@ -28,7 +29,7 @@
 1. Login to MySQL Server and create a MySQL database
     - If you are using command-line client, execute this command: `CREATE DATABASE post_db;`, you may replace `post_db` with the name you preferred, you can also use `pyposts`
     - **In this guide, we use `pyposts` as example**
-2. Select the newly create database `pyposts` using by executing: `USE pyposts;`
+2. Select the newly created database `pyposts` using by executing: `USE pyposts;`
 3. Create table `posts` by executing (if using command-line client):
 ```
 create table posts ( \
@@ -49,7 +50,7 @@ username TEXT, \
 author TEXT \
 );
 ```
-**Warning: Table and Columns name must not be changed! Data type of column `content` can be changed but not recommended!**
+**Warning: Table and Column names must not be changed! Data type of column `content` can be changed but not recommended!**
 
 5. Create a database user with password by executing this command (if using command-line client):
 `CREATE USER "{username}"@"{server_hostname}" IDENTIFIED BY "{password}";`
