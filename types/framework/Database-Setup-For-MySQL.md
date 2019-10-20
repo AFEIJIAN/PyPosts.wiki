@@ -6,8 +6,8 @@
     - [Automated](#requirements_automated)
 
 - [Setup](#setup)
-    - [Manual](#setup_manual)
-    - [Automated (Via `Python` script)](#setup_automated)
+    - [Manual](#manual_1)
+    - [Automated (Via `Python` script)](#automated_1)
 
 ## Requirements
 ### Manual
