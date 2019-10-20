@@ -2,8 +2,8 @@
 
 ## Navigation
 - [Requirements](#requirements)
-    - [Manual](#requirements_manual)
-    - [Automated](#requirements_automated)
+    - [Manual](#manual)
+    - [Automated](#automated)
 
 - [Setup](#setup)
     - [Manual](#manual-1)
