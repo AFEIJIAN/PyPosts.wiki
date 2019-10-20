@@ -1,7 +1,7 @@
 # API Reference
 
 ## Navigation
-- [Class: `PostManager`](#class:-postmanager)
+- [Class: `PostManager`](#class-postmanager)
     - [Initialization](#initialization-constructor)
     - Post Reading
         - [`GetPostById`](#getpostbyid)
