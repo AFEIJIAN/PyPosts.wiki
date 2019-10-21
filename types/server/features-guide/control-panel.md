@@ -1,0 +1,1 @@
+This page shows one of our feature, the control panel.
