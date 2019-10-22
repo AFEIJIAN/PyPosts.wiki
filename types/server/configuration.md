@@ -8,7 +8,7 @@ This page shows how you can generate or modify a configuration which is required
 ## About Configuration
 - PyPosts Server use `JSON` to store configurations for easier reading.
 - MySQL Server host's information also stores inside this configuration file
-    - Therefore make sure others can't view and acquire your configuration file, these can be setup by setting permissions
+    - Therefore **make sure others can't view and acquire your configuration file**, these can be setup by setting permissions
 
 ## Generate
 - PyPosts included a `Python` script for easier configuration generating, it is called `confgen.py`
