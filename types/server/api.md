@@ -16,7 +16,7 @@
     - `type` (only for some `action`)
     - `content`
 
-### `action`
+###### `action`
 - Contain action you want to do with the post according to the `post_id`
 - **Cannot be empty**
 - Supported values are:
@@ -42,8 +42,21 @@
         - `post_id`, `content` and `type` must be a string and **must not empty**
         - If update is successful, `1` (OK) will be returned, otherwise it must be an [error](#errors)
 
-### `post_id`
-- Contain action 
+###### `post_id`
+- Contain post id which is used to make reference of a post
+- Value must be in string, even though it is a `int`
+- It can be omitted according to the value of `action` contain, see [`action`](#action)
+
+###### `type`
+- Contain type name of post's information
+- Supported values are:
+    - `title`
+    - `content`
+    - (need to be added)
+
+###### `content`
+- Contain value of the according to the type of post's information
+- If value `action` is `write`, value must be in `JSON` string
 
 ## `/posts`
 - Methods supported: `POST`
