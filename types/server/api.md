@@ -53,6 +53,7 @@
     - `title`, the post's title
     - `content`, the post's content
     - `author`, the post's author (it's `id`)
+    - `post_id`, **only post's string ID is accepted**
 
 ###### `content`
 - Contain value of the according to the type of post's information
