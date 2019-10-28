@@ -43,16 +43,16 @@
         - If update is successful, `1` (OK) will be returned, otherwise it must be an [error](#errors)
 
 ###### `post_id`
-- Contain post id which is used to make reference of a post
-- Value must be in string, even though it is a `int`
+- Contain **post id or post string id** which is used to make reference of a post
+- Value must be in string, even though if the value is a post's id which is `int`
 - It can be omitted according to the value of `action` contain, see [`action`](#action)
 
 ###### `type`
 - Contain type name of post's information
 - Supported values are:
-    - `title`
-    - `content`
-    - (need to be added)
+    - `title`, the post's title
+    - `content`, the post's content
+    - `author`, the post's author (it's `id`)
 
 ###### `content`
 - Contain value of the according to the type of post's information
@@ -60,7 +60,7 @@
 
 ## `/posts`
 - Methods supported: `POST`
-- Support request headers: `application/x-www-form-urlencoded`
+- Supported request headers: `application/x-www-form-urlencoded`
 
 ## Errors
 - In case an error, an error code will be returned
