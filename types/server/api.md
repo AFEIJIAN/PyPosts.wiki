@@ -65,4 +65,4 @@
 
 ## Errors
 - In case an error, an error code will be returned
-- Please refer [here](/types/server/error_codes) for more details
+- Please refer [here](/types/server/message_codes) for more details
