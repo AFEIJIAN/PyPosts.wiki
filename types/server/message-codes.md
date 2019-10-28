@@ -1,6 +1,6 @@
 This contains custom message codes which are defined by ourselves.
 
-**These message codes will update frequently, therefore please be attention to changelog on each release
+**These message codes will update frequently, therefore please be attention to changelog on each release**
 
 Message codes will categorize by number ranges, for example
 - 300 - 400, Error codes
