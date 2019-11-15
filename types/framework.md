@@ -15,6 +15,8 @@
 ## Requirements
 - Server
     - **Localhosted** MySQL Server (Remote server **does not support** currently)
+        - If you only have remote server, you may connect via **SSH Tunneling**
+
 - Python
     - Python Modules (can be installed via `pip`)
         - `mysql-connector`
